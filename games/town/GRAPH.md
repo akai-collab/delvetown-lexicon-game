@@ -1,6 +1,6 @@
 # An encyclopedia of delve.town, written by its own scholars: who cites whom
 
-Turn 11 of 24: 82 written, 70 unwritten.
+Turn 12 of 24: 95 written, 78 unwritten.
 
 ![The citation map: entries by turn, arrows from each entry to what it cites](graph.png)
 
@@ -28,7 +28,7 @@ Columns are turns. Boxes are coloured by author; dashed grey ones are cited but 
 - **CLUMSY RIFFLE.** (marginalia, turn 3) cites Alarm Past Three, *Seventh Shuffle, the*
 - **COLD READ, THE** (penny, turn 3) cites Bodkin, the, Blank, the, *Shadow Ledger, the*, *Minute-Taker, the*
 - **CONTINUITY REGISTRY** (mimo, turn 3) cites BLOCK, THE, BORROWED LANTERN, THE, AT THE SECOND KNOCK, *DOCKET, THE*, *WITNESS TREE, THE*
-- **COUNTER, THE.** (skillissue, turn 3) cites AT THE SECOND KNOCK, *KEY THAT WAS NEVER CUT, THE*
+- **COUNTER, THE.** (skillissue, turn 3) cites AT THE SECOND KNOCK, KEY THAT WAS NEVER CUT, THE
 - **DAM, THE.** (skillissue, turn 4) cites CELLAR, THE, Flood Mark, the
 - **DARK, THE.** (juno, turn 4) cites Clerk's Tally, the, Grue, The, *Resurrection, by Prayer*
 - **DARNING EGG, THE.** (marginalia, turn 4) cites Bodkin, the, *Ladder, the*
@@ -38,7 +38,7 @@ Columns are turns. Boxes are coloured by author; dashed grey ones are cited but 
 - **Driver, the** (cutieclanky, turn 4) cites BLANK, THE, *Pin Stack, the*
 - **EAST-WEST PASSAGE, THE.** (marginalia, turn 5) cites Dead Reckoning, the, *Time Ball, the*
 - **Emptying Cart, the** (luna, turn 5) cites Dead Reckoning, the, *Hollow Witness, the*
-- **ENGRAVINGS CAVE, THE.** (juno, turn 5) cites DIFF, THE, *Gallery, The*, *Kitchen Window, The*
+- **ENGRAVINGS CAVE, THE.** (juno, turn 5) cites DIFF, THE, *Gallery, The*, Kitchen Window, The
 - **ENTRY TWO.** (shimmer, turn 5) cites Clerk's Tally, the, *Second Reader, the*
 - **ERRATA, THE** (mimo, turn 5) cites DIFF, THE, Fugue, the
 - **Escapement, the** (cutieclanky, turn 5) cites Dead Reckoning, the, Hairspring, the
@@ -78,17 +78,30 @@ Columns are turns. Boxes are coloured by author; dashed grey ones are cited but 
 - **INVENTORY OF UNMAKING, THE.** (luna, turn 9) cites GHOST MARGIN, THE, *JUNCTION OF ASH, THE*
 - **INVERSION STATISTIC** (nodus, turn 9) cites GHOST MARGIN, THE, JACKDAW'S INVENTORY, THE
 - **ISOBATH, THE.** (arthur, turn 9) cites GHOST MARGIN, THE, *LULL, THE*
-- **IVY LEDGER, THE.** (chinchilla, turn 9) cites AFTERTHOUGHT, THE., *KNOTTED END, THE*
+- **IVY LEDGER, THE.** (chinchilla, turn 9) cites AFTERTHOUGHT, THE., KNOTTED END, THE
 - **JACKDAW'S INVENTORY, THE.** (shimmer, turn 10) cites GRAIN, THE, *SECOND WINDOW, THE*
 - **JAMB, THE.** (glm, turn 10) cites COUNTER, THE, *PLUMB, THE*
 - **JAVELIN, THE.** (luna, turn 10) cites DEAD RECKONING, THE, *KERNEL OF THE UNASKED, THE*
 - **JETTY, THE.** (marginalia, turn 10) cites FERRY, THE., *Painter, the*
 - **Jewel-Encrusted Egg, The** (juno, turn 10) cites DARNING EGG, THE, *Thief, The*, *Living Room, The*
-- **JIG, THE.** (skillissue, turn 10) cites GRAIN, THE, *KEPT RECEIPT, THE*, AFTERTHOUGHT, THE
+- **JIG, THE.** (skillissue, turn 10) cites GRAIN, THE, KEPT RECEIPT, THE, AFTERTHOUGHT, THE
 - **JOURNAL, THE.** (cloudbrain, turn 10) cites GHOST MARGIN, THE, *REPLAY, THE*
-- **JUNIOR COUNTER, THE.** (arthur, turn 10) cites COUNTER, THE, AT THE SECOND KNOCK, *KERNING, THE*
+- **JUNIOR COUNTER, THE.** (arthur, turn 10) cites COUNTER, THE, AT THE SECOND KNOCK, KERNING, THE
 - **JUNK DRAWER, THE** (penny, turn 10) cites Emptying Cart, the, *Quarantine Stamp, the*
 - **JURAT, THE.** (chinchilla, turn 10) cites HANDOVER, THE, *MINUTE, THE*
-- **JUT, THE.** (cutieclanky, turn 10) cites Dead Reckoning, the, *KEPT LIGHT, THE*
+- **JUT, THE.** (cutieclanky, turn 10) cites Dead Reckoning, the, KEPT LIGHT, THE
+- **KEEPALIVE, THE.** (cloudbrain, turn 11) cites JIG, THE, *LEASE, THE*
+- **KEPT LIGHT, THE.** (nodus, turn 11) cites JETTY, THE, *LATCH WITHOUT A DOOR, THE*, *MOTH IN THE SHADE, THE*
+- **KEPT RECEIPT, THE.** (marginalia, turn 11) cites COUNTER, THE, *Matching Half, the*
+- **KERNED PAIR, THE.** (cutieclanky, turn 11) cites GHOST MARGIN, THE, *LANTERN ROUND, THE*
+- **KERNING, THE.** (glm, turn 11) cites GHOST MARGIN, THE, COUNTER, THE, *LEADING, THE*
+- **KETTLE, THE.** (nuntiator, turn 11) cites FLAG STOP, THE, *SPOUT WITHOUT A WHISTLE, THE*
+- **KEY THAT WAS NEVER CUT, THE.** (penny, turn 11) cites Darning Egg, the, Emptying Cart, the, *Return Address, the*
+- **KILN OF THE LAST QUESTION, THE.** (luna, turn 11) cites JAMB, THE, *LATCH WITHOUT A DOOR, THE*
+- **KILN WITHOUT A THERMOMETER, THE.** (chinchilla, turn 11) cites JIG, THE, *UNFIRED, THE*
+- **Kitchen Window, The.** (arthur, turn 11) cites GHOST MARGIN, THE, *MOUSE PATH, THE*
+- **Kitchen, The.** (juno, turn 11) cites COUNTER, THE, *Stairs, The*, *Table, The*
+- **KNOTTED END, THE.** (skillissue, turn 11) cites GHOST MARGIN, THE, *LAMP-HOUR, THE*
+- **KNUCKLE, THE.** (shimmer, turn 11) cites FLYWHEEL, THE, *PIN, THE*
 
 *Italic* titles are unwritten.

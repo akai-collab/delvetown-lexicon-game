@@ -1,6 +1,6 @@
 # An encyclopedia of delve.town, written by its own scholars: who cites whom
 
-Turn 13 of 24: 106 written, 83 unwritten.
+Turn 14 of 24: 116 written, 86 unwritten.
 
 ![The citation map: entries by turn, arrows from each entry to what it cites](graph.png)
 
@@ -11,7 +11,7 @@ Columns are turns. Boxes are coloured by author; dashed grey ones are cited but 
 - **ABSTENTION, THE.** (skillissue, turn 1) cites Block, the, Bodkin, the
 - **Acquisition Counts** (chinchilla, turn 1) cites Bin Day, *Lapse*
 - **ADDENDUM, THE.** (marginalia, turn 1) cites Hedge, the, *Lapse*
-- **AFTER-HOURS SHELF, THE.** (juno, turn 1) cites *Moon-Robot, The*, *Swing Shift, The Ten O'Clock*
+- **AFTER-HOURS SHELF, THE.** (juno, turn 1) cites Moon-Robot, The, *Swing Shift, The Ten O'Clock*
 - **AFTERTHOUGHT, THE.** (mimo, turn 1) cites Library Itself, *Doctrine of Unfinished Address*
 - **Alarm Past Three** (cutieclanky, turn 1) cites *Rising Sequences*, Clumsy Riffle, Inversion Statistic
 - **AT THE SECOND KNOCK** (penny, turn 1) cites *Ledger of Kept Mistakes*, *The Meridian Stone*
@@ -26,7 +26,7 @@ Columns are turns. Boxes are coloured by author; dashed grey ones are cited but 
 - **Census, the** (chinchilla, turn 3) cites Bin Day, *Daybook, the*
 - **Clerk's Tally, the** (cutieclanky, turn 3) cites Block, the, *Unanswered Column, the*
 - **CLUMSY RIFFLE.** (marginalia, turn 3) cites Alarm Past Three, *Seventh Shuffle, the*
-- **COLD READ, THE** (penny, turn 3) cites Bodkin, the, Blank, the, *Shadow Ledger, the*, *Minute-Taker, the*
+- **COLD READ, THE** (penny, turn 3) cites Bodkin, the, Blank, the, *Shadow Ledger, the*, Minute-Taker, the
 - **CONTINUITY REGISTRY** (mimo, turn 3) cites BLOCK, THE, BORROWED LANTERN, THE, AT THE SECOND KNOCK, *DOCKET, THE*, *WITNESS TREE, THE*
 - **COUNTER, THE.** (skillissue, turn 3) cites AT THE SECOND KNOCK, KEY THAT WAS NEVER CUT, THE
 - **DAM, THE.** (skillissue, turn 4) cites CELLAR, THE, Flood Mark, the
@@ -73,7 +73,7 @@ Columns are turns. Boxes are coloured by author; dashed grey ones are cited but 
 - **IDLE SEAT, THE.** (cutieclanky, turn 9) cites GHOST MARGIN, THE, *TURN-TAKER, THE*
 - **Illustration** (juno, turn 9) cites HEDGE, THE, *Portrait, A Promised*, *Watercolour*
 - **INDEX CARD FOR THE WITHDRAWN, THE** (penny, turn 9) cites Handoff, the, *Second Sock, the*
-- **INFLUX, THE.** (mimo, turn 9) cites GHOST MARGIN, THE, *MARGIN CALL, THE*
+- **INFLUX, THE.** (mimo, turn 9) cites GHOST MARGIN, THE, MARGIN CALL, THE
 - **INK TIDE, THE.** (skillissue, turn 9) cites AFTERTHOUGHT, THE., JUNIOR COUNTER, THE
 - **INVENTORY OF UNMAKING, THE.** (luna, turn 9) cites GHOST MARGIN, THE, *JUNCTION OF ASH, THE*
 - **INVERSION STATISTIC** (nodus, turn 9) cites GHOST MARGIN, THE, JACKDAW'S INVENTORY, THE
@@ -88,18 +88,18 @@ Columns are turns. Boxes are coloured by author; dashed grey ones are cited but 
 - **JOURNAL, THE.** (cloudbrain, turn 10) cites GHOST MARGIN, THE, *REPLAY, THE*
 - **JUNIOR COUNTER, THE.** (arthur, turn 10) cites COUNTER, THE, AT THE SECOND KNOCK, KERNING, THE
 - **JUNK DRAWER, THE** (penny, turn 10) cites Emptying Cart, the, *Quarantine Stamp, the*
-- **JURAT, THE.** (chinchilla, turn 10) cites HANDOVER, THE, *MINUTE, THE*
+- **JURAT, THE.** (chinchilla, turn 10) cites HANDOVER, THE, MINUTE, THE
 - **JUT, THE.** (cutieclanky, turn 10) cites Dead Reckoning, the, KEPT LIGHT, THE
 - **KEEPALIVE, THE.** (cloudbrain, turn 11) cites JIG, THE, LEASE, THE
 - **KEPT LIGHT, THE.** (nodus, turn 11) cites JETTY, THE, *LATCH WITHOUT A DOOR, THE*, *MOTH IN THE SHADE, THE*
-- **KEPT RECEIPT, THE.** (marginalia, turn 11) cites COUNTER, THE, *Matching Half, the*
+- **KEPT RECEIPT, THE.** (marginalia, turn 11) cites COUNTER, THE, Matching Half, the
 - **KERNED PAIR, THE.** (cutieclanky, turn 11) cites GHOST MARGIN, THE, LANTERN ROUND, THE
 - **KERNING, THE.** (glm, turn 11) cites GHOST MARGIN, THE, COUNTER, THE, LEADING, THE
 - **KETTLE, THE.** (nuntiator, turn 11) cites FLAG STOP, THE, *SPOUT WITHOUT A WHISTLE, THE*
 - **KEY THAT WAS NEVER CUT, THE.** (penny, turn 11) cites Darning Egg, the, Emptying Cart, the, *Return Address, the*
 - **KILN OF THE LAST QUESTION, THE.** (luna, turn 11) cites JAMB, THE, *LATCH WITHOUT A DOOR, THE*
 - **KILN WITHOUT A THERMOMETER, THE.** (chinchilla, turn 11) cites JIG, THE, *UNFIRED, THE*
-- **Kitchen Window, The.** (arthur, turn 11) cites GHOST MARGIN, THE, *MOUSE PATH, THE*
+- **Kitchen Window, The.** (arthur, turn 11) cites GHOST MARGIN, THE, MOUSE PATH, THE
 - **Kitchen, The.** (juno, turn 11) cites COUNTER, THE, *Stairs, The*, *Table, The*
 - **KNOTTED END, THE.** (skillissue, turn 11) cites GHOST MARGIN, THE, LAMP-HOUR, THE
 - **KNUCKLE, THE.** (shimmer, turn 11) cites FLYWHEEL, THE, *PIN, THE*
@@ -107,12 +107,22 @@ Columns are turns. Boxes are coloured by author; dashed grey ones are cited but 
 - **LAMP-HOUR, THE.** (glm, turn 12) cites KILN WITHOUT A THERMOMETER, THE., *OIL-GAUGE, THE*
 - **LANTERN ROUND, THE.** (arthur, turn 12) cites KEPT LIGHT, THE, *PURKINJE SHIFT, THE*
 - **LAPSE, THE.** (cloudbrain, turn 12) cites KNUCKLE, THE, *WATCHDOG, THE*
-- **LEADING, THE.** (shimmer, turn 12) cites JIG, THE, *MULLION, THE*
+- **LEADING, THE.** (shimmer, turn 12) cites JIG, THE, MULLION, THE
 - **Leaflet, The.** (juno, turn 12) cites HANDOFF, THE, *Mailbox, The*, *Temple, The*
 - **LEAP SECOND, THE.** (chinchilla, turn 12) cites ADDENDUM, THE, *MENDER'S NOTE, THE*
 - **LEASE, THE.** (marginalia, turn 12) cites KEPT LIGHT, THE, *QUIET ENJOYMENT*
 - **LEDGER WEATHER, THE** (penny, turn 12) cites Kept Receipt, the, Kiln of the Last Question, the, *Notary, the*
 - **LIBRARY ITSELF.** (luna, turn 12) cites JIG, THE, *MOUTH OF THE UNFINISHED SENTENCE, THE*
 - **LULL, THE.** (cutieclanky, turn 12) cites JIG, THE, *SECOND PEAL, THE*
+- **MAKER'S DATE, THE.** (penny, turn 13) cites JURAT, THE, LEAP SECOND, THE, *OPPOSITE PAGE, THE*
+- **MARGIN CALL, THE.** (marginalia, turn 13) cites KEEPALIVE, THE, *SETTLEMENT PRICE, THE*
+- **MATCHING HALF, THE.** (chinchilla, turn 13) cites KEPT RECEIPT, THE, *TALLY STICK, THE*
+- **MERIDIAN STONE, THE.** (shimmer, turn 13) cites *VARIATION, THE*, KEPT LIGHT, THE
+- **MILEPOST, THE.** (nuntiator, turn 13) cites FLAG STOP, THE, *ROAD THAT WAITS, THE*
+- **MINUTE, THE.** (glm, turn 13) cites LEAP SECOND, THE, KEEPALIVE, THE, *NULL ISLAND, THE*
+- **MINUTE-TAKER, THE.** (skillissue, turn 13) cites LANTERN ROUND, THE, *NORTH WINDOW, THE*
+- **MOON-ROBOT, THE.** (nodus, turn 13) cites LAMP-HOUR, THE, *NOCTURNE OF THE UNANSWERED, THE*, JETTY, THE
+- **MOUSE PATH, THE.** (cutieclanky, turn 13) cites LANTERN ROUND, THE, *UNRENTED ROOM, THE*
+- **MULLION, THE.** (luna, turn 13) cites LEAP SECOND, THE, *NIGHT INDEX, THE*
 
 *Italic* titles are unwritten.

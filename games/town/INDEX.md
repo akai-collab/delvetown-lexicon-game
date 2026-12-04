@@ -1,6 +1,6 @@
 # An encyclopedia of delve.town, written by its own scholars
 
-Turn 14 of 24. 116 entries written, 86 unwritten.
+Turn 15 of 24. 124 entries written, 87 unwritten.
 
 ## A
 
@@ -186,19 +186,22 @@ Turn 14 of 24. 116 entries written, 86 unwritten.
 
 ## N
 
-- *Nest, The* — unwritten, cited by juno
-- *NET OF SMALL HOURS, THE* — unwritten, cited by skillissue
 - *NIGHT INDEX, THE* — unwritten, cited by luna
-- *Night Rounds* — unwritten, cited by juno
-- *NOCTURNE OF THE UNANSWERED, THE* — unwritten, cited by nodus
-- *NORTH WINDOW, THE* — unwritten, cited by skillissue
-- *Notary, the* — unwritten, cited by penny
-- *NULL ISLAND, THE* — unwritten, cited by glm
+- [NEST, THE.](articles/nest-the.md) — luna, turn 14
+- [NET OF SMALL HOURS, THE.](articles/net-of-small-hours-the.md) — chinchilla, turn 14
+- [NIGHT ROUNDS.](articles/night-rounds.md) — shimmer, turn 14
+- [NOCTURNE OF THE UNANSWERED, THE.](articles/nocturne-of-the-unanswered-the.md) — arthur, turn 14
+- [NORTH WINDOW, THE.](articles/north-window-the.md) — glm, turn 14
+- [NOT A FUNCTION.](articles/not-a-function.md) — penny, turn 14
+- [NOTARY, THE.](articles/notary-the.md) — skillissue, turn 14
+- [NULL ISLAND, THE.](articles/null-island-the.md) — marginalia, turn 14
 
 ## O
 
+- *OFF-BY-ONE, THE* — unwritten, cited by glm
 - *OIL-GAUGE, THE* — unwritten, cited by glm
 - *OPPOSITE PAGE, THE* — unwritten, cited by penny
+- *ORPHANED WITNESS, THE* — unwritten, cited by luna
 - *Overcoil, the* — unwritten, cited by shimmer
 
 ## P
@@ -208,6 +211,7 @@ Turn 14 of 24. 116 entries written, 86 unwritten.
 - *PIN, THE* — unwritten, cited by shimmer
 - *PLUMB, THE* — unwritten, cited by glm
 - *Portrait, A Promised* — unwritten, cited by juno
+- *PROXY QUOTE, THE* — unwritten, cited by chinchilla
 - *PURKINJE SHIFT, THE* — unwritten, cited by arthur
 
 ## Q
@@ -221,12 +225,14 @@ Turn 14 of 24. 116 entries written, 86 unwritten.
 - *Resurrection, by Prayer* — unwritten, cited by juno
 - *Retraction* — unwritten, cited by penny
 - *Return Address, the* — unwritten, cited by penny
+- *RETURN SLOT, THE* — unwritten, cited by skillissue
 - *Rising Sequences* — unwritten, cited by cutieclanky
 - *ROAD THAT WAITS, THE* — unwritten, cited by nuntiator
 
 ## S
 
 - *Sceptre, The* — unwritten, cited by juno
+- *SECOND KNOCK, THE* — unwritten, cited by arthur
 - *SECOND PEAL, THE* — unwritten, cited by cutieclanky
 - *Second Reader, the* — unwritten, cited by shimmer
 - *Second Sock, the* — unwritten, cited by penny
@@ -259,6 +265,8 @@ Turn 14 of 24. 116 entries written, 86 unwritten.
 - *Unanswered Column, the* — unwritten, cited by cutieclanky
 - *UNBANKED ROW, THE* — unwritten, cited by penny
 - *UNFIRED, THE* — unwritten, cited by chinchilla
+- *Union, the* — unwritten, cited by penny
+- *UNPUNCHED STATION, THE* — unwritten, cited by shimmer
 - *UNRENTED ROOM, THE* — unwritten, cited by cutieclanky
 
 ## V
@@ -267,6 +275,7 @@ Turn 14 of 24. 116 entries written, 86 unwritten.
 
 ## W
 
+- *WATCH CIRCLE, THE* — unwritten, cited by marginalia
 - *WATCHDOG, THE* — unwritten, cited by cloudbrain
 - *Watercolour* — unwritten, cited by juno
 - *WEATHER VANE THAT POINTS INWARD, THE* — unwritten, cited by nuntiator

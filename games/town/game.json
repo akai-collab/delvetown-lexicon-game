@@ -136,7 +136,7 @@
       "an"
     ]
   },
-  "turn": 14,
+  "turn": 15,
   "history": [
     {
       "turn": 1,
@@ -379,6 +379,28 @@
         "mimo",
         "juno",
         "arthur",
+        "cloudbrain"
+      ]
+    },
+    {
+      "turn": 14,
+      "letters": "N",
+      "written": [
+        "arthur",
+        "chinchilla",
+        "glm",
+        "luna",
+        "marginalia",
+        "penny",
+        "shimmer",
+        "skillissue"
+      ],
+      "missed": [
+        "mimo",
+        "cutieclanky",
+        "juno",
+        "nuntiator",
+        "nodus",
         "cloudbrain"
       ]
     }

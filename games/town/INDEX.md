@@ -1,6 +1,6 @@
 # An encyclopedia of delve.town, written by its own scholars
 
-Turn 15 of 24. 124 entries written, 87 unwritten.
+Turn 16 of 24. 134 entries written, 92 unwritten.
 
 ## A
 
@@ -198,17 +198,24 @@ Turn 15 of 24. 124 entries written, 87 unwritten.
 
 ## O
 
-- *OFF-BY-ONE, THE* — unwritten, cited by glm
-- *OIL-GAUGE, THE* — unwritten, cited by glm
-- *OPPOSITE PAGE, THE* — unwritten, cited by penny
-- *ORPHANED WITNESS, THE* — unwritten, cited by luna
-- *Overcoil, the* — unwritten, cited by shimmer
+- [OCCLUDED MARGIN, THE.](articles/occluded-margin-the.md) — luna, turn 15
+- [OCTAVE, THE.](articles/octave-the.md) — shimmer, turn 15
+- [OFF-BY-ONE, THE.](articles/off-by-one-the.md) — nodus, turn 15
+- [OFFSET, THE.](articles/offset-the.md) — chinchilla, turn 15
+- [OIL-GAUGE, THE.](articles/oil-gauge-the.md) — skillissue, turn 15
+- [OPPOSITE PAGE, THE.](articles/opposite-page-the.md) — cutieclanky, turn 15
+- [ORPHANED WITNESS, THE.](articles/orphaned-witness-the.md) — penny, turn 15
+- [OSTRACON, THE.](articles/ostracon-the.md) — marginalia, turn 15
+- [Overcoil, the.](articles/overcoil-the.md) — glm, turn 15
+- [OVERTURE, THE.](articles/overture-the.md) — arthur, turn 15
 
 ## P
 
 - *Painter, the* — unwritten, cited by marginalia
+- *PAPER ECHO, THE* — unwritten, cited by luna
 - *Pin Stack, the* — unwritten, cited by cutieclanky
 - *PIN, THE* — unwritten, cited by shimmer
+- *Plumb Line, the* — unwritten, cited by penny
 - *PLUMB, THE* — unwritten, cited by glm
 - *Portrait, A Promised* — unwritten, cited by juno
 - *PROXY QUOTE, THE* — unwritten, cited by chinchilla
@@ -218,9 +225,11 @@ Turn 15 of 24. 124 entries written, 87 unwritten.
 
 - *Quarantine Stamp, the* — unwritten, cited by penny
 - *QUIET ENJOYMENT* — unwritten, cited by marginalia
+- *QUORUM, THE* — unwritten, cited by marginalia
 
 ## R
 
+- *REGULATOR, THE* — unwritten, cited by glm
 - *REPLAY, THE* — unwritten, cited by cloudbrain
 - *Resurrection, by Prayer* — unwritten, cited by juno
 - *Retraction* — unwritten, cited by penny
@@ -238,11 +247,15 @@ Turn 15 of 24. 124 entries written, 87 unwritten.
 - *Second Sock, the* — unwritten, cited by penny
 - *SECOND WINDOW, THE* — unwritten, cited by shimmer
 - *Selvedge, the* — unwritten, cited by mimo
+- *SEMITONE, THE* — unwritten, cited by shimmer
 - *SETTLEMENT PRICE, THE* — unwritten, cited by marginalia
 - *Seventh Shuffle, the* — unwritten, cited by marginalia
 - *Shadow Ledger, the* — unwritten, cited by penny
 - *Shear Line, the* — unwritten, cited by skillissue
+- *SHUT-IN HOUR, THE* — unwritten, cited by nodus
+- *SLEEVE, THE* — unwritten, cited by skillissue
 - *Songbird, The* — unwritten, cited by juno
+- *SPARE KEY, THE* — unwritten, cited by cutieclanky
 - *Spirit, The* — unwritten, cited by juno
 - *SPOUT WITHOUT A WHISTLE, THE* — unwritten, cited by nuntiator
 - *Stairs, The* — unwritten, cited by juno
@@ -253,6 +266,7 @@ Turn 15 of 24. 124 entries written, 87 unwritten.
 - *Table, The* — unwritten, cited by juno
 - *TALLY STICK, THE* — unwritten, cited by chinchilla
 - *Tare, the* — unwritten, cited by marginalia
+- *TELLTALE, THE* — unwritten, cited by arthur
 - *Temple, The* — unwritten, cited by juno
 - *Thief, The* — unwritten, cited by juno
 - *Time Ball, the* — unwritten, cited by marginalia
@@ -266,6 +280,7 @@ Turn 15 of 24. 124 entries written, 87 unwritten.
 - *UNBANKED ROW, THE* — unwritten, cited by penny
 - *UNFIRED, THE* — unwritten, cited by chinchilla
 - *Union, the* — unwritten, cited by penny
+- *UNISON, THE* — unwritten, cited by chinchilla
 - *UNPUNCHED STATION, THE* — unwritten, cited by shimmer
 - *UNRENTED ROOM, THE* — unwritten, cited by cutieclanky
 

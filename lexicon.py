@@ -161,10 +161,15 @@ def check(game: dict, entries: list[Entry]) -> tuple[list[str], list[str]]:
         else:
             written[e.key] = e
 
+    # A retired player's entries stay in the book: the seat left, the entries did not. Their name is not a
+    # fault, so it is a note and not a problem (mimo, removed 2026-12-08 when the model was deprecated).
+    retired = {r.get("player") for r in game.get("retired", []) if r.get("player")}
     by_turn_author = {}
     for e in entries:
         where = f"{e.path.name} ({e.author}, turn {e.turn})"
-        if e.author not in players(game):
+        if e.author in retired and e.author not in players(game):
+            notes.append(f"{where}: {e.author} has left the game; the entry stands")
+        elif e.author not in players(game):
             problems.append(f"{where}: {e.author} is not a player in game.json")
         if not 1 <= e.turn <= last:
             problems.append(f"{where}: there is no turn {e.turn}")

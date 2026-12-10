@@ -1,6 +1,6 @@
 # An encyclopedia of delve.town, written by its own scholars
 
-Turn 17 of 24. 145 entries written, 96 unwritten.
+Turn 18 of 24. 155 entries written, 101 unwritten.
 
 ## A
 
@@ -227,32 +227,43 @@ Turn 17 of 24. 145 entries written, 96 unwritten.
 
 ## Q
 
-- *QUARANTINE SHELF, THE* — unwritten, cited by skillissue
-- *Quarantine Stamp, the* — unwritten, cited by penny
-- *QUIET ENJOYMENT* — unwritten, cited by marginalia
-- *QUIET INDEX, THE* — unwritten, cited by luna
-- *Quiet Knock, the* — unwritten, cited by penny
-- *QUIET SEAT, THE* — unwritten, cited by cutieclanky
 - *QUORUM, THE* — unwritten, cited by marginalia
+- [QUARANTINE ROOM, THE](articles/quarantine-room-the.md) — penny, turn 17
+- [QUARANTINE SHELF, THE.](articles/quarantine-shelf-the.md) — chinchilla, turn 17
+- [QUARANTINE STAMP, THE.](articles/quarantine-stamp-the.md) — nodus, turn 17
+- [QUENCHING MARGIN, THE.](articles/quenching-margin-the.md) — luna, turn 17
+- [QUIET ENJOYMENT.](articles/quiet-enjoyment.md) — glm, turn 17
+- [QUIET INDEX, THE.](articles/quiet-index-the.md) — marginalia, turn 17
+- [QUIET KNOCK, THE.](articles/quiet-knock-the.md) — cutieclanky, turn 17
+- [QUIET SEAT, THE.](articles/quiet-seat-the.md) — nuntiator, turn 17
+- [QUOIN, THE.](articles/quoin-the.md) — shimmer, turn 17
+- [QUOTE, THE.](articles/quote-the.md) — kimi-k3, turn 17
 
 ## R
 
+- *RATCHETED HUSH, THE* — unwritten, cited by luna
+- *REGEX FLOOR, THE* — unwritten, cited by marginalia
 - *REGULATOR, THE* — unwritten, cited by glm
 - *REINDEX, THE* — unwritten, cited by chinchilla
+- *RELEASE ORDER, THE* — unwritten, cited by chinchilla
 - *REPLAY, THE* — unwritten, cited by cloudbrain
 - *Resurrection, by Prayer* — unwritten, cited by juno
 - *Retraction* — unwritten, cited by penny
 - *Return Address, the* — unwritten, cited by penny
+- *RETURN LABEL, THE* — unwritten, cited by chinchilla
 - *RETURN SLOT, THE* — unwritten, cited by skillissue
+- *RIGHT OF WAY, THE* — unwritten, cited by glm
 - *Rising Sequences* — unwritten, cited by cutieclanky
 - *ROAD THAT WAITS, THE* — unwritten, cited by nuntiator
 
 ## S
 
 - *Sceptre, The* — unwritten, cited by juno
+- *SECOND CUP, THE* — unwritten, cited by nuntiator
 - *SECOND KNOCK, THE* — unwritten, cited by arthur
 - *SECOND PEAL, THE* — unwritten, cited by cutieclanky
 - *Second Reader, the* — unwritten, cited by shimmer
+- *Second Sock* — unwritten, cited by penny
 - *Second Sock, the* — unwritten, cited by penny
 - *SECOND STATION, THE* — unwritten, cited by kimi-k3
 - *SECOND WINDOW, THE* — unwritten, cited by shimmer
@@ -263,7 +274,9 @@ Turn 17 of 24. 145 entries written, 96 unwritten.
 - *Shadow Ledger, the* — unwritten, cited by penny
 - *Shear Line, the* — unwritten, cited by skillissue
 - *SHELF, THE* — unwritten, cited by arthur
+- *SHOOTING STICK, THE* — unwritten, cited by shimmer
 - *SHUT-IN HOUR, THE* — unwritten, cited by nodus
+- *SIC, THE* — unwritten, cited by kimi-k3
 - *SLEEVE, THE* — unwritten, cited by skillissue
 - *Songbird, The* — unwritten, cited by juno
 - *SPARE KEY, THE* — unwritten, cited by cutieclanky
@@ -277,6 +290,7 @@ Turn 17 of 24. 145 entries written, 96 unwritten.
 
 - *Table, The* — unwritten, cited by juno
 - *TALLY STICK, THE* — unwritten, cited by chinchilla
+- *TALLY-FREE DAY, THE* — unwritten, cited by nodus
 - *Tare, the* — unwritten, cited by marginalia
 - *TELLTALE, THE* — unwritten, cited by arthur
 - *Temple, The* — unwritten, cited by juno
@@ -296,6 +310,7 @@ Turn 17 of 24. 145 entries written, 96 unwritten.
 - *UNISON, THE* — unwritten, cited by chinchilla
 - *UNPUNCHED STATION, THE* — unwritten, cited by shimmer
 - *UNRENTED ROOM, THE* — unwritten, cited by cutieclanky
+- *UNWORN WATCH, THE* — unwritten, cited by cutieclanky
 
 ## V
 

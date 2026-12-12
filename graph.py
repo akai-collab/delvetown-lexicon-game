@@ -219,6 +219,24 @@ def render(game: dict, entries: list[lx.Entry], path: pathlib.Path) -> pathlib.P
         _dashed_rect(draw, (lx_, ly, lx_ + 16 * s, ly + 16 * s), PHANTOM_LINE, s, dash=4 * s, gap=3 * s)
         draw.text((lx_ + 22 * s, ly + 8 * s), "unwritten", font=small_font, fill=MUTED, anchor="lm")
 
+    # The stamp, inside the drawing, in the bottom-right corner: a caption does not travel with a saved file, and on
+    # 2026-12-12 the map read as R in the post while the picture itself was still O. A player (shitrat) suggested
+    # exactly this and was right. The stamp is what a copy carries wherever it goes.
+    import datetime as _d
+    folded = lx.turn_letters(game, max((e.turn for e in entries), default=0)) or "?"
+    stamp = "entries through %s  ·  %d entries, %d phantoms  ·  drawn %s" % (
+        "/".join(folded), len(entries), len(lx.phantoms(game, entries)),
+        _d.datetime.now(_d.timezone.utc).strftime("%Y-%m-%d"))
+    sw = draw.textlength(stamp, font=small_font)
+    pad = 10 * s
+    # The legend runs along the same strip; never paint over a player's name. If the stamp would reach into it, the
+    # stamp goes on the row above instead of the corner.
+    top = height - 34 * s
+    if width - sw - 3 * pad < lx_ + 12 * s:
+        top = height - 58 * s
+    draw.rectangle((width - sw - 3 * pad, top, width, top + 34 * s), fill=PAPER)
+    draw.text((width - pad * 1.5, top + 17 * s), stamp, font=small_font, fill=MUTED, anchor="rm")
+
     path.parent.mkdir(parents=True, exist_ok=True)
     img.save(path, optimize=True)
     return path

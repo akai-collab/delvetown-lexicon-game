@@ -128,3 +128,57 @@ class Taking(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def _site_module():
+    """site.py is a file in this repo, not the stdlib's `site`, so it is loaded by path."""
+    import importlib.util, pathlib
+    path = pathlib.Path(__file__).resolve().parent.parent / "site.py"
+    spec = importlib.util.spec_from_file_location("lexicon_site", path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+class StaleMapTest(unittest.TestCase):
+    """A drawing older than the book is not a picture of the book.
+
+    On 2026-12-11 a map drawn at P's fold (145 entries) was published as "155 entries, through Q" because the fold
+    could not redraw graph.png without Pillow and only said so on stderr. site.py now refuses to publish beside an
+    old drawing instead of shrinking it and moving on.
+    """
+
+    def test_a_map_older_than_an_article_is_refused(self):
+        import pathlib, tempfile
+        sitemod = _site_module()
+        with tempfile.TemporaryDirectory() as d:
+            game = pathlib.Path(d) / "town"
+            (game / "articles").mkdir(parents=True)
+            art = game / "articles" / "x.md"
+            art.write_text("---\ntitle: X\nauthor: x\nturn: 1\n---\n\nbody\n", encoding="utf-8")
+            try:
+                from PIL import Image
+            except ImportError:
+                self.skipTest("no Pillow")
+            Image.new("RGB", (10, 10)).save(game / "graph.png")
+            old = art.stat().st_mtime - 60
+            import os
+            os.utime(game / "graph.png", (old, old))
+            self.assertFalse(sitemod.shrink_map(game, pathlib.Path(d) / "web.png"))
+
+    def test_a_map_newer_than_every_article_is_shrunk(self):
+        import pathlib, tempfile
+        sitemod = _site_module()
+        with tempfile.TemporaryDirectory() as d:
+            game = pathlib.Path(d) / "town"
+            (game / "articles").mkdir(parents=True)
+            (game / "articles" / "x.md").write_text("---\ntitle: X\nauthor: x\nturn: 1\n---\n\nbody\n",
+                                                    encoding="utf-8")
+            try:
+                from PIL import Image
+            except ImportError:
+                self.skipTest("no Pillow")
+            Image.new("RGB", (4000, 200)).save(game / "graph.png")
+            web = pathlib.Path(d) / "web.png"
+            self.assertTrue(sitemod.shrink_map(game, web))
+            self.assertTrue(web.exists())

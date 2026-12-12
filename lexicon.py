@@ -419,7 +419,11 @@ def write_pages(game_dir: pathlib.Path, game: dict, entries: list[Entry]) -> str
     except ImportError:
         (game_dir / "GRAPH.md").write_text(graph_md(game, entries, has_image=(game_dir / "graph.png").exists()),
                                            encoding="utf-8")
-        return "graph.png not redrawn: Pillow is not installed (pip install pillow)"
+        # Loud on purpose. This note sat in a fold's stderr on 2026-12-10 and the map then went out one turn stale
+        # under a caption claiming to be current (145 entries described as 155, 2026-12-11). A skipped drawing is
+        # not housekeeping: the site keeps serving the old one, and nothing on the page says which turn it shows.
+        return ("STALE MAP: graph.png NOT redrawn (no Pillow) — the site will keep serving the previous drawing.\n"
+                "  redraw it: ~/embed-venv/bin/python lexicon.py --game town index")
     graph.render(game, entries, game_dir / "graph.png")
     (game_dir / "GRAPH.md").write_text(graph_md(game, entries), encoding="utf-8")
     return ""

@@ -194,6 +194,14 @@ def map_size(game_dir: pathlib.Path) -> tuple[int, int]:
     return (0, 0)
 
 
+def _stamp(p) -> str:
+    return _dt.datetime.fromtimestamp(p.stat().st_mtime, _dt.timezone.utc).strftime("%Y-%m-%d %H:%MZ")
+
+
+def _stamp_of(t: float) -> str:
+    return _dt.datetime.fromtimestamp(t, _dt.timezone.utc).strftime("%Y-%m-%d %H:%MZ")
+
+
 def shrink_map(game_dir: pathlib.Path, out: pathlib.Path) -> bool:
     """A web-sized copy, because the map is drawn ~7700 px wide for the forge."""
     try:
@@ -204,6 +212,17 @@ def shrink_map(game_dir: pathlib.Path, out: pathlib.Path) -> bool:
     src = game_dir / "graph.png"
     if not src.exists():
         print("  no graph.png: run `lexicon.py index` first", file=sys.stderr)
+        return False
+    # A drawing older than the book is a lie with a caption on it: on 2026-12-11 a map drawn at P's fold, showing
+    # 145 entries, went out under "155 entries, through Q" because `lexicon.py fold` cannot redraw graph.png
+    # without Pillow and said so only on stderr. Refuse to publish a stale map instead; `lexicon.py index` with the
+    # venv that has Pillow is the fix, and --force-stale is for deliberately re-publishing an old drawing.
+    newest = max([p.stat().st_mtime for p in (game_dir / "articles").glob("*.md")] or [0])
+    if src.stat().st_mtime < newest - 1:
+        print("  STALE MAP: graph.png was drawn %s, before the newest article (%s)."
+              % (_stamp(src), _stamp_of(newest)), file=sys.stderr)
+        print("  redraw it: ~/embed-venv/bin/python lexicon.py --game %s index"
+              % game_dir.name, file=sys.stderr)
         return False
     img = Image.open(src)
     if img.width > WEB_MAP_WIDTH:
@@ -240,6 +259,10 @@ def main(argv: list[str]) -> int:
     made = shrink_map(game_dir, web)
     if made:
         print("wrote %s (%d bytes)" % (web, web.stat().st_size))
+    elif a.upload:
+        # Publishing the page while the picture is a turn behind is how the stale map got out on 2026-12-11.
+        print("  refusing to publish: the page would go up beside an old drawing", file=sys.stderr)
+        return 1
 
     if not a.upload:
         print("not uploaded; pass --upload to PUT it to https://%s.pleroma.nexus/" % SITE)

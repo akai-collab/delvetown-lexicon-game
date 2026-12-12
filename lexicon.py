@@ -19,6 +19,7 @@ Standard library only; the map picture (graph.py) needs Pillow. Pass --game NAME
 import argparse
 import datetime as _dt
 import json
+import os
 import pathlib
 import re
 import sys
@@ -443,7 +444,38 @@ def pick_game(name: str | None) -> pathlib.Path:
     return found[0]
 
 
+VENV_PYTHON = pathlib.Path.home() / "embed-venv" / "bin" / "python"
+
+
+def _reexec_for_pillow(argv: list[str]) -> None:
+    """Hand the run to the interpreter that can draw, instead of skipping the map.
+
+    The system python has no Pillow, so fold/index/open wrote INDEX.md and GRAPH.md and left graph.png as it was —
+    which is how a drawing from P's fold went out under a caption claiming Q (2026-12-11). Skipping is not a neutral
+    failure: the site keeps serving the old picture. Re-exec once in the venv that has Pillow, guarded so a box
+    without that venv still runs (and says STALE MAP).
+    """
+    if not sys.argv[0].endswith("lexicon.py"):   # imported by the tests, not run as a script
+        return
+    try:
+        import PIL  # noqa: F401
+        return
+    except ImportError:
+        pass
+    if os.environ.get("LEXICON_NO_REEXEC") or not VENV_PYTHON.exists():
+        return
+    # The venv's python is a symlink to /usr/bin/python3, so comparing executables says "already there" from the
+    # system interpreter too. sys.prefix is what actually differs.
+    if pathlib.Path(sys.prefix).resolve() == VENV_PYTHON.parent.parent.resolve():
+        return
+    os.environ["LEXICON_NO_REEXEC"] = "1"
+    os.execv(str(VENV_PYTHON), [str(VENV_PYTHON), os.path.abspath(__file__)] + list(argv[1:]))
+
+
 def main(argv: list[str] | None = None) -> int:
+    _reexec_for_pillow(sys.argv)
+    if argv is None:
+        argv = sys.argv[1:]
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--game")
     sub = ap.add_subparsers(dest="cmd", required=True)

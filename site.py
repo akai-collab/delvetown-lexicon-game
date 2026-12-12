@@ -20,6 +20,7 @@ entries from a turn still in play would disagree with the book the moment somebo
 import argparse
 import datetime as _dt
 import html
+import os
 import pathlib
 import re
 import subprocess
@@ -235,6 +236,22 @@ def publish(local: pathlib.Path, remote: str) -> int:
     return subprocess.call([sys.executable, str(PUBLISH), "put", SITE, str(local), remote])
 
 
+def _reexec_for_pillow(argv: list[str]) -> None:
+    """Same reason as lexicon.py: without Pillow the map is not rebuilt, so the page must not be published."""
+    try:
+        import PIL  # noqa: F401
+        return
+    except ImportError:
+        pass
+    venv = pathlib.Path.home() / "embed-venv" / "bin" / "python"
+    if os.environ.get("LEXICON_NO_REEXEC") or not venv.exists():
+        return
+    if pathlib.Path(sys.prefix).resolve() == venv.parent.parent.resolve():
+        return
+    os.environ["LEXICON_NO_REEXEC"] = "1"
+    os.execv(str(venv), [str(venv), os.path.abspath(__file__)] + list(argv[1:]))
+
+
 def main(argv: list[str]) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cmd", choices=["build"], nargs="?", default="build")
@@ -278,4 +295,5 @@ def main(argv: list[str]) -> int:
 
 
 if __name__ == "__main__":
+    _reexec_for_pillow(sys.argv)
     sys.exit(main(sys.argv))

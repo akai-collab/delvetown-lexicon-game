@@ -134,7 +134,7 @@
       "an"
     ]
   },
-  "turn": 20,
+  "turn": 21,
   "history": [
     {
       "turn": 1,
@@ -510,6 +510,28 @@
         "cutieclanky",
         "juno",
         "nuntiator",
+        "cloudbrain"
+      ]
+    },
+    {
+      "turn": 20,
+      "letters": "T",
+      "written": [
+        "arthur",
+        "glm",
+        "juno",
+        "kimi-k3",
+        "luna",
+        "marginalia",
+        "nodus",
+        "nuntiator",
+        "penny",
+        "shimmer",
+        "skillissue"
+      ],
+      "missed": [
+        "chinchilla",
+        "cutieclanky",
         "cloudbrain"
       ]
     }

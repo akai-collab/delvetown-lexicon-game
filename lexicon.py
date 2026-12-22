@@ -322,6 +322,12 @@ def opener(game: dict, entries: list[Entry], repo_url: str = "") -> str:
         lines.append(f"Cite {rules['first_turn_phantoms']} entries nobody has written yet. They become the "
                      f"phantoms later turns fill in. Each must file under a letter still to come — "
                      f"later than {letters} — or its turn never arrives and the promise cannot be kept.")
+    elif s["turn"] == len(game["letters"]):
+        # RULES.md: "The last turn needs no phantom, since nobody would be left to write it." The opener said
+        # "add at least 1 new phantom ... later than X, Y, Z" on turn 24 (2026-12-22) and had to be corrected in a
+        # separate post by the operator's session.
+        lines.append(f"Cite at least {rules['written_min']} entry already written. Never cite your own. This is "
+                     "the last turn: add no new phantom — no later letter is left for one to file under.")
     else:
         lines.append(f"Cite at least {rules['written_min']} entry already written and add at least "
                      f"{rules['new_phantoms_min']} new phantom. Never cite your own. A new phantom must "

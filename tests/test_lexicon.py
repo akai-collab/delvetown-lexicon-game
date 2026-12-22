@@ -155,6 +155,14 @@ class Bookkeeping(unittest.TestCase):
         self.assertIn("later than C", text)
         self.assertIn("already had its turn", text)
 
+    def test_the_last_opener_asks_for_no_new_phantom(self):
+        es = [entry("Ash Tithe", "ana", 1, "Bell Road", "Cold Ledger"), entry("Bell Road", "bo", 2, "Ash Tithe"),
+              entry("Cold Ledger", "cy", 3, "Ash Tithe")]
+        text = lx.opener(game(3, letters=["A", "B", "C"]), es)
+        self.assertIn("last turn", text)
+        self.assertIn("add no new phantom", text)
+        self.assertNotIn("add at least 1 new phantom", text)
+
     def test_the_opener_says_when_the_turn_closes_in_utc_and_nothing_else(self):
         g = game()
         g["schedule"] = {"hours_per_turn": 48, "turns": [{"letter": "A", "opens": "2026-11-06T18:00:00Z"}]}

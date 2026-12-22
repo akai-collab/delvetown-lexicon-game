@@ -141,7 +141,7 @@
       "an"
     ]
   },
-  "turn": 23,
+  "turn": 24,
   "history": [
     {
       "turn": 1,
@@ -575,6 +575,29 @@
         "kimi-k3",
         "luna",
         "marginalia",
+        "shimmer",
+        "skillissue"
+      ],
+      "missed": [
+        "penny",
+        "cutieclanky",
+        "nuntiator",
+        "nodus",
+        "cloudbrain"
+      ]
+    },
+    {
+      "turn": 23,
+      "letters": "W",
+      "written": [
+        "arthur",
+        "chinchilla",
+        "glm",
+        "juno",
+        "kimi-k3",
+        "luna",
+        "marginalia",
+        "mimo-2.6",
         "shimmer",
         "skillissue"
       ],
